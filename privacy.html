@@ -20,16 +20,16 @@
     <h1>Privacy Policy</h1>
     <p class="meta">Arrowind Puzzle (Android, package <code>com.vayuwebsolution.arrowind</code>)<br />
     Developer: VAYU WEB SOLUTIONS, Surat, India<br />
-    Effective date: 17 December 2026 · Last updated: 24 December 2026</p>
+    Effective date: 17 December 2026 · Last updated: 29 December 2026</p>
   </header>
 
   <section class="summary">
     <h2>The short version</h2>
     <ul>
       <li>You can play without an account. We never ask for your email, phone number, password, contacts, photos, camera, microphone or GPS location.</li>
-      <li>Our game server keeps a random install ID, the display name, preset avatar and country you choose, your level and league score, and basic device and gameplay records. Google Firebase and AppMetrica receive gameplay events and crash reports so we can fix and improve the Game.</li>
+      <li>Our game server keeps a random install ID, the display name, preset avatar and country you choose, your level and league score, and basic device and gameplay records. From version 1.0.3 it also keeps how you came to install the Game (for example, which ad or link), the estimated value of the ads shown in your copy of the Game, and more details about your phone. Google Firebase and AppMetrica receive gameplay events and crash reports so we can fix and improve the Game.</li>
       <li>Other players see your display name, avatar, country flag and league score on league boards.</li>
-      <li>The Game is free because it shows ads. Google AdMob and its advertising partners collect your device's advertising ID and similar data to show and measure ads. You can refuse personalised ads.</li>
+      <li>The Game is free because it shows ads. Google AdMob and its advertising partners collect your device's advertising ID and similar data to show and measure ads. You can refuse personalised ads. From version 1.0.3 our own server also receives the advertising ID, where your choices allow it, and keeps it only as a coded value.</li>
       <li>We do not sell your data for money. Some privacy laws, including several US state laws, still call ad-related data sharing a "sale" or "sharing". You can opt out (<a href="#us">section 10</a>).</li>
       <li>You can ask us to delete your data at any time: <a href="delete.html">Delete your data</a>.</li>
     </ul>
@@ -81,7 +81,7 @@
       <td>Created automatically</td>
       <td>To link your league profile, saved progress and gameplay records to your copy of the Game</td>
       <td>Performance of our contract with you (providing the Game)</td>
-      <td>On the device until you clear app data or uninstall. On the server, see the rows below.</td>
+      <td>On the device until you clear app data or uninstall. From version 1.0.3 it is also part of your phone's Android backup, if you have backup switched on (section 2.2). On the server, see the rows below.</td>
     </tr>
     <tr>
       <td><strong>Profile</strong>: display name (up to 20 characters), avatar (one of 12 built-in pictures; you cannot upload a photo), and country (chosen from a list)</td>
@@ -114,9 +114,44 @@
     <tr>
       <td><strong>IP address</strong></td>
       <td>Your device's internet connection</td>
-      <td>To deliver data to your device and to block abuse, such as too many requests</td>
+      <td>To deliver data to your device and to block abuse, such as too many requests. From version 1.0.3, while we run Google Ads campaigns, it is also passed to Google once, when the Game is first opened (<a href="#share">section 5</a>).</td>
       <td>Legitimate interests (security)</td>
       <td>Our server holds it only in memory for a few minutes and does not save it with your profile or events. Our hosting and network providers may keep short security logs under their own rules.</td>
+    </tr>
+    <tr>
+      <td><strong>How you came to install the Game</strong> (from version 1.0.3): the install details that Google Play gives the Game. These can include the name and ID of an ad campaign, the ad's click identifier, the times of the click and of the install, and which store installed the Game. If you came from a Meta (Facebook or Instagram) ad: the campaign, ad set and ad it belonged to, and whether you tapped it or only saw it. If you tapped one of our own tracking links: the details in that link.</td>
+      <td>Google Play on your device; the Facebook, Facebook Lite or Instagram app on your device, if you have one; our tracking link</td>
+      <td>To learn which ads and links bring players, so that we can decide where to advertise</td>
+      <td>Legitimate interests (measuring our advertising)</td>
+      <td>Until you ask us to delete it, or 24 months after your last activity</td>
+    </tr>
+    <tr>
+      <td><strong>Advertising ID</strong> (from version 1.0.3): your device's Android advertising ID, and whether you have limited ad tracking</td>
+      <td>Your device. Where Google's consent message applies to you, the Game sends it only after you have agreed there to information being stored or read on your device. It is not kept or passed on if you have deleted the ID or opted out of ad personalisation in Android settings.</td>
+      <td>To recognise a reinstall as the same player and, while we run Google Ads campaigns, to ask Google which campaign brought the install (<a href="#share">section 5</a>)</td>
+      <td>Consent where the law requires it; otherwise legitimate interests (measuring our advertising)</td>
+      <td>Our server does not save the ID itself. It keeps a one-way coded value made from it, which we cannot turn back into the ID, until you ask us to delete it or 24 months after your last activity.</td>
+    </tr>
+    <tr>
+      <td><strong>Ads shown in your copy of the Game</strong> (from version 1.0.3): for each ad shown, the time, the kind of ad (banner, full-screen or rewarded), the estimated amount it earned and the currency, the ad network that supplied it, and the place and level in the Game where it appeared</td>
+      <td>The ad software in the Game, which reports an estimated value for each ad</td>
+      <td>To work out what the Game earns for each player and for each ad campaign, and to check our figures against our AdMob reports</td>
+      <td>Legitimate interests (measuring our advertising and income)</td>
+      <td>Until you ask us to delete your data, or 24 months after your last activity. Then the install ID is removed from these records, so the amounts can no longer be linked to you.</td>
+    </tr>
+    <tr>
+      <td><strong>Phone details</strong> (from version 1.0.3): maker and model, Android version and build, processor type, screen size, language, time zone, mobile carrier name, the country of your SIM card and mobile network, when the Game was first installed and last updated, and your answers in Google's consent message (whether it applies to you, and whether you allowed your data to be used for ads)</td>
+      <td>Your device</td>
+      <td>To set your league country, to report by device and country, to recognise reinstalls, and to pass your consent choices on with anything we send to Google Ads</td>
+      <td>Legitimate interests</td>
+      <td>Until you ask us to delete it, or 24 months after your last activity</td>
+    </tr>
+    <tr>
+      <td><strong>Taps on our tracking links</strong>: when someone taps a link of ours that leads to the Game's Play Store page, the time, the link and the details in it, the country worked out from the IP address, the browser and device type that the browser reports, and the page the tap came from. The IP address itself is not saved.</td>
+      <td>Your browser, before the Game is installed</td>
+      <td>To count the taps on each link and to connect a later install to the link</td>
+      <td>Legitimate interests (measuring our advertising)</td>
+      <td>For as long as we use them in our advertising reports. On their own they hold no name, install ID or advertising ID.</td>
     </tr>
     <tr>
       <td><strong>Support and privacy messages</strong>: your email address and anything you write. If you use <em>Feedback</em> in the Game, your email app opens with your phone model in the subject line.</td>
@@ -131,7 +166,8 @@
   <h3>2.2 Data that stays on your device</h3>
   <ul>
     <li>Your settings (sound, music, vibration, voice, guidelines, background colour), local progress, and reminder times.</li>
-    <li>Your device's country and language setting, which the Game reads on the device to choose which ad rules apply. It is not sent to our server.</li>
+    <li>Your device's country and language setting, which the Game reads on the device to choose which ad rules apply. Up to version 1.0.2 they are not sent to our server. From version 1.0.3 the language and the country of your SIM card or mobile network are sent (section 2.1).</li>
+    <li><strong>Android backup</strong> (from version 1.0.3): if backup is switched on in your phone's settings, Android copies the Game's saved data (your settings, local progress and install ID) to the backup in your own Google account, and puts it back when you reinstall the Game or set up a new phone. This lets us recognise you as the same player. That copy is held by Google for you, not by us. You can switch backup off in your phone's Android settings.</li>
     <li>The consent choices you make in Google's consent message, which Google's consent tool stores on the device.</li>
   </ul>
 
@@ -167,9 +203,9 @@
   <p>Ads are requested through <strong>Google AdMob</strong>. AdMob runs an auction ("mediation") in which the partners on our <a href="partners.html">partners page</a> can bid to show the ad. Each partner is an independent company and handles the data it collects under its own privacy policy.</p>
   <h3>Your choices</h3>
   <ul>
-    <li><strong>Consent message.</strong> If you are in the EEA, the UK, Switzerland or another place where the law requires it, the Game shows Google's consent message before personalised ads are used. You can accept, refuse, or choose by purpose and by partner. If you refuse, you may still see ads, but they will not be personalised using your activity elsewhere. Ads may still use limited data such as your approximate location, device type and the app you are using, to show and measure them and to prevent fraud.</li>
+    <li><strong>Consent message.</strong> If you are in the EEA, the UK, Switzerland or another place where the law requires it, the Game shows Google's consent message before personalised ads are used. You can accept, refuse, or choose by purpose and by partner. If you refuse, you may still see ads, but they will not be personalised using your activity elsewhere. Ads may still use limited data such as your approximate location, device type and the app you are using, to show and measure them and to prevent fraud. From version 1.0.3, the Game also sends your advertising ID to our own server only after you have agreed in this message to information being stored or read on your device (<a href="#collect">section 2.1</a>).</li>
     <li><strong>Change your choice later</strong> at any time from <em>Settings → Privacy settings</em> in the Game, or by emailing us. Withdrawing consent is as easy as giving it. It does not affect processing that happened before.</li>
-    <li><strong>Android settings.</strong> In <em>Settings → Privacy → Ads</em> (the wording varies by phone), you can delete or reset your advertising ID. Once deleted, apps receive a string of zeros instead of an ID, which stops ads being personalised to that ID.</li>
+    <li><strong>Android settings.</strong> In <em>Settings → Privacy → Ads</em> (the wording varies by phone), you can delete or reset your advertising ID. Once deleted, apps receive a string of zeros instead of an ID, which stops ads being personalised to that ID. Our server then neither keeps nor passes on an advertising ID for you.</li>
     <li><strong>US residents</strong> can opt out of the "sale" or "sharing" of personal data for targeted ads; see <a href="#us">section 10</a>.</li>
   </ul>
   <p>Google's own information: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/technologies/ads">Google advertising</a>.</p>
@@ -179,6 +215,8 @@
     <li><strong>Other players</strong>: your league profile, as described in <a href="#public">section 6</a>.</li>
     <li><strong>Hosting and network providers</strong> that run our game server (<code>arr.vayuwebsolution.com</code>) and protect it from attacks. They act only on our instructions.</li>
     <li><strong>Google AdMob and advertising partners</strong> (<a href="partners.html">full list</a>), which collect data directly from your device to show, measure and secure ads. We do not upload your display name, profile or league data to them.</li>
+    <li><strong>Google Ads, to measure our own campaigns</strong> (from version 1.0.3, and only while we run Google Ads campaigns): when the Game is first opened, our server asks Google which of our campaigns, if any, brought the install. With the question it sends your advertising ID where your choices allow it (<a href="#collect">section 2.1</a>), the ad's click identifier if Google Play gave one, the time of first opening, the app version, your phone's model, Android version and language, your country and IP address, and your consent answers. Google answers with the campaign and ad group, and we then tell Google whether we counted the install for that campaign. Google uses what it receives to count and improve our campaigns, under its own privacy policy.</li>
+    <li><strong>Meta (Facebook and Instagram) ads</strong> (from version 1.0.3, and only while we run Meta ads): the Game asks the Facebook, Facebook Lite or Instagram app on your phone, if you have one, which of our ads the install followed. This happens on your device. We do not send your data to Meta to do it.</li>
     <li><strong>Google (Firebase Analytics and Crashlytics) and AppMetrica</strong>, which receive the analytics and crash data described in <a href="#collect">section 2.5</a> and process it for us.</li>
     <li><strong>Google Play</strong>, which handles downloads, updates and in-app reviews under Google's privacy policy. If you rate the Game 4 or 5 stars in our rating window, Google's review window or the Play Store page opens.</li>
     <li><strong>Authorities or other parties</strong>, if the law requires it, or to protect the rights, property or safety of our players, us or others.</li>
@@ -192,10 +230,13 @@
   <h2 id="retention">7. How long we keep data</h2>
   <ul>
     <li><strong>League profile, progress and restore code</strong>: until you ask us to delete them, or 24 months after your last activity in the Game, whichever comes first.</li>
+    <li><strong>How you came to install the Game, phone details and the coded advertising ID</strong> (from version 1.0.3): the same as your league profile.</li>
+    <li><strong>Records of ads shown</strong> (from version 1.0.3): linked to your install ID for the same period. After that, or when you ask for deletion, the install ID is removed from them. The amounts stay only as figures that cannot be linked to you.</li>
+    <li><strong>Taps on our tracking links</strong>: for as long as we use them in our advertising reports. On their own they hold no name, install ID or advertising ID.</li>
     <li><strong>IP address</strong>: held in memory for rate limiting for a few minutes; not saved by us.</li>
     <li><strong>Support emails</strong>: 24 months after the conversation ends.</li>
     <li><strong>Records of privacy requests</strong>: the date, type of request and install ID or restore code involved, kept for 3 years to show we handled the request.</li>
-    <li><strong>Data on your device</strong>: until you clear the Game's storage or uninstall it.</li>
+    <li><strong>Data on your device</strong>: until you clear the Game's storage or uninstall it. A copy in your phone's Android backup (section 2.2) is kept by Google under the rules of your Google account.</li>
     <li><strong>Firebase Analytics</strong>: 14 months. <strong>Crashlytics reports</strong>: 90 days. <strong>AppMetrica</strong>: as set out in its own policy.</li>
     <li><strong>Advertising partners</strong> keep data for the periods in their own policies.</li>
   </ul>
@@ -206,7 +247,7 @@
     <li>All traffic between the Game and our server is encrypted with HTTPS (TLS).</li>
     <li>League score updates are signed, to stop forged scores.</li>
     <li>Only authorised people at VAYU WEB SOLUTIONS can open the server's admin tools, and only for running the Game, support and safety.</li>
-    <li>We keep the data minimal: no passwords, no email addresses on the server, no precise location.</li>
+    <li>We keep the data minimal: no passwords, no email addresses on the server, no precise location, and the advertising ID only as a coded value.</li>
     <li>Requests are rate-limited to slow down abuse.</li>
   </ul>
   <p>No system is completely secure. If a breach of personal data affects you, we will tell you and the relevant authorities as and when the law requires.</p>
@@ -229,9 +270,9 @@
   <h2 id="us">10. US state privacy rights</h2>
   <p>This section applies to residents of California and other US states with comprehensive privacy laws (for example Colorado, Connecticut, Virginia, Texas, Oregon and others).</p>
   <ul>
-    <li><strong>Categories we collect</strong> (in the past 12 months): identifiers (install ID, advertising ID collected by ad partners, IP address); internet or electronic activity (gameplay and ad interaction events); approximate geolocation (country from IP); and profile information you choose (display name, avatar, country). We do not collect sensitive personal information.</li>
+    <li><strong>Categories we collect</strong> (in the past 12 months): identifiers (install ID; advertising ID, collected by ad partners and, from version 1.0.3, received by our server and kept as a coded value; ad click identifiers; IP address); internet or electronic activity (gameplay and ad interaction events and, from version 1.0.3, the ads shown and their estimated value, and the ad or link that led to your install); approximate geolocation (country from IP, SIM card or mobile network); device details (section 2.1); and profile information you choose (display name, avatar, country). We do not collect sensitive personal information.</li>
     <li><strong>Sources, purposes and retention</strong>: as described in sections 2 and 7.</li>
-    <li><strong>"Sale" and "sharing"</strong>: we do not sell personal data for money. However, letting advertising partners collect identifiers and ad activity from the Game for cross-context behavioural (targeted) advertising may count as a "sale" or "sharing" under these laws. The recipients are the advertising partners on our <a href="partners.html">partners page</a>. We do not knowingly sell or share the personal data of consumers under 16.</li>
+    <li><strong>"Sale" and "sharing"</strong>: we do not sell personal data for money. However, letting advertising partners collect identifiers and ad activity from the Game for cross-context behavioural (targeted) advertising may count as a "sale" or "sharing" under these laws. The recipients are the advertising partners on our <a href="partners.html">partners page</a>. From version 1.0.3, while we run Google Ads campaigns, sending the identifiers described in <a href="#share">section 5</a> to Google Ads to measure those campaigns may also count, and Google Ads is then a recipient too. We do not knowingly sell or share the personal data of consumers under 16.</li>
     <li><strong>Your rights</strong>: to know or access, delete, correct, get a portable copy, opt out of the sale or sharing of personal data and of targeted advertising, and not to be treated differently for using these rights.</li>
     <li><strong>How to opt out of sale, sharing or targeted ads</strong>: open <em>Settings → Privacy settings</em> in the Game and turn off the sale or sharing of your data, or email us with the subject "Do Not Sell or Share". You can also delete your advertising ID in Android settings.</li>
     <li><strong>Authorised agents</strong> may make a request for you with your signed permission. We may ask you to confirm the request directly.</li>
@@ -239,7 +280,7 @@
   </ul>
 
   <h2 id="eu">11. EEA, UK and Switzerland</h2>
-  <p>The legal bases we rely on are listed in section 2: performance of a contract (providing the Game you asked to play), legitimate interests (security, fixing errors, fair play and improving the Game, balanced against your rights), consent (personalised advertising and the related use of your device's advertising ID, through Google's consent message), and legal obligation. You can object to processing based on legitimate interests at any time. You have the right to complain to your local data protection authority. In the UK, that is the Information Commissioner's Office (ico.org.uk).</p>
+  <p>The legal bases we rely on are listed in section 2: performance of a contract (providing the Game you asked to play), legitimate interests (security, fixing errors, fair play, improving the Game, and measuring which ads bring players and what the Game earns, balanced against your rights), consent (personalised advertising and the related use of your device's advertising ID, including sending it to our server and to Google Ads, through Google's consent message), and legal obligation. You can object to processing based on legitimate interests at any time. You have the right to complain to your local data protection authority. In the UK, that is the Information Commissioner's Office (ico.org.uk).</p>
 
   <h2 id="india">12. India</h2>
   <p>We process digital personal data in line with the Digital Personal Data Protection Act, 2023 and its Rules. This policy is our notice of the personal data we process and why (section 2). Where we rely on your consent, you can withdraw it as easily as you gave it (section 4). You may access, correct, update and erase your data, nominate another person to exercise your rights, and raise a grievance with us (<a href="#contact">section 17</a>). If you are not satisfied with our response, you may complain to the Data Protection Board of India.</p>

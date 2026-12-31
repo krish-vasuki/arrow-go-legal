@@ -20,14 +20,14 @@
     <h1>Privacy Policy</h1>
     <p class="meta">Arrowind Puzzle (Android, package <code>com.vayuwebsolution.arrowind</code>)<br />
     Developer: VAYU WEB SOLUTIONS, Surat, India<br />
-    Effective date: 17 December 2026 · Last updated: 29 December 2026</p>
+    Effective date: 17 December 2026 · Last updated: 31 December 2026</p>
   </header>
 
   <section class="summary">
     <h2>The short version</h2>
     <ul>
       <li>You can play without an account. We never ask for your email, phone number, password, contacts, photos, camera, microphone or GPS location.</li>
-      <li>Our game server keeps a random install ID, the display name, preset avatar and country you choose, your level and league score, and basic device and gameplay records. From version 1.0.3 it also keeps how you came to install the Game (for example, which ad or link), the estimated value of the ads shown in your copy of the Game, and more details about your phone. Google Firebase and AppMetrica receive gameplay events and crash reports so we can fix and improve the Game.</li>
+      <li>Our game server keeps a random install ID, the display name, preset avatar and country you choose, your level and league score, and basic device and gameplay records. From version 1.0.3 it also keeps how you came to install the Game (for example, which ad or link), the estimated value of the ads shown in your copy of the Game, and more details about your phone. From version 1.0.5 it also keeps play statistics (such as play time and level results), your push notification token and whether notifications are allowed. Google Firebase and AppMetrica receive gameplay events and crash reports so we can fix and improve the Game.</li>
       <li>Other players see your display name, avatar, country flag and league score on league boards.</li>
       <li>The Game is free because it shows ads. Google AdMob and its advertising partners collect your device's advertising ID and similar data to show and measure ads. You can refuse personalised ads. From version 1.0.3 our own server also receives the advertising ID, where your choices allow it, and keeps it only as a coded value.</li>
       <li>We do not sell your data for money. Some privacy laws, including several US state laws, still call ad-related data sharing a "sale" or "sharing". You can opt out (<a href="#us">section 10</a>).</li>
@@ -147,6 +147,34 @@
       <td>Until you ask us to delete it, or 24 months after your last activity</td>
     </tr>
     <tr>
+      <td><strong>Play statistics</strong> (from version 1.0.4; more from version 1.0.5): your total play time, the number of play sessions, and how many levels you won and failed. From version 1.0.5 also, for each level you play: whether you won it, failed it, left it or closed the Game, how long it took, and how many moves and boosters you used.</td>
+      <td>The Game, while you play and when you put it away</td>
+      <td>To see which levels are too hard or too easy, how long players stay, and which ads and links bring players who keep playing</td>
+      <td>Legitimate interests (improving the Game and measuring our advertising)</td>
+      <td>Your totals (play time, sessions, levels won and failed) are kept with your profile, until you ask us to delete them or 24 months after your last activity. The details of each level are only added to daily totals for that level, which are not linked to you.</td>
+    </tr>
+    <tr>
+      <td><strong>Counts of ad and notification steps</strong> (from version 1.0.5): how many times, in your copy of the Game, an ad was asked for, shown, held back, closed or failed to load, a rewarded video was watched to the end, a booster was used, a reminder or push message was shown or opened, the Game was opened, and the update prompt was shown</td>
+      <td>The Game</td>
+      <td>To see where ads and reminders work and where they fail</td>
+      <td>Legitimate interests</td>
+      <td>Our server only adds them to daily totals by install source, campaign, country and app version. They are not saved with your install ID.</td>
+    </tr>
+    <tr>
+      <td><strong>Push notification token and notification setting</strong> (from version 1.0.5): the random push token that Firebase gives your copy of the Game (section 2.4), whether notifications are allowed for the Game, and the difference between your phone's time and UTC</td>
+      <td>Your device</td>
+      <td>To send push messages at a suitable hour where you are, to see how many players allow notifications, and to learn whether the Game is still installed (Firebase tells us when a token has stopped working), so that we can count how many players keep the Game, including for each ad campaign. We do not use the token to show you ads.</td>
+      <td>Legitimate interests</td>
+      <td>Until you ask us to delete it, the token stops working, or 24 months after your last activity</td>
+    </tr>
+    <tr>
+      <td><strong>Test group</strong> (from version 1.0.5): a number from 0 to 99 that the Game works out from your install ID, and the names of any tests of the Game's ad rules that your copy takes part in</td>
+      <td>Created automatically</td>
+      <td>To try a change to the Game's ad rules with a share of the players and compare the results</td>
+      <td>Legitimate interests</td>
+      <td>Same as your profile</td>
+    </tr>
+    <tr>
       <td><strong>Taps on our tracking links</strong>: when someone taps a link of ours that leads to the Game's Play Store page, the time, the link and the details in it, the country worked out from the IP address, the browser and device type that the browser reports, and the page the tap came from. The IP address itself is not saved.</td>
       <td>Your browser, before the Game is installed</td>
       <td>To count the taps on each link and to connect a later install to the link</td>
@@ -154,7 +182,7 @@
       <td>For as long as we use them in our advertising reports. On their own they hold no name, install ID or advertising ID.</td>
     </tr>
     <tr>
-      <td><strong>Support and privacy messages</strong>: your email address and anything you write. If you use <em>Feedback</em> in the Game, your email app opens with your phone model in the subject line.</td>
+      <td><strong>Support and privacy messages</strong>: your email address and anything you write. If you use <em>Feedback</em> in the Game, your email app opens with the Game's version and your phone model in the subject line; from version 1.0.5 also the first 12 characters of your install ID.</td>
       <td>You</td>
       <td>To answer you and keep a record of requests</td>
       <td>Legitimate interests; legal obligation (privacy requests)</td>
@@ -175,15 +203,15 @@
   <p>When the Game asks for an ad, Google AdMob and the advertising partners on our <a href="partners.html">partners page</a> collect data directly from your device through their software built into the Game. This can include your Android advertising ID, IP address (and the approximate location worked out from it), device make, model and settings, operating system, language, app name and version, network type, ad interactions (views, clicks, completions), and diagnostic data. They use it to choose and show ads, cap how often you see an ad, measure results, pay us, and prevent fraud. Where you have agreed, they may also personalise ads using information about your activity in other apps and websites. See <a href="#ads">section 4</a>.</p>
 
   <h3>2.4 Notifications</h3>
-  <p>After you reach level 5, the Game may ask whether you want daily reminders. If you allow them, reminders are scheduled on your device (by default at about 10:00 and 21:00). These are local notifications made on your device.</p>
-  <p>We may also send occasional push messages about the Game, such as new levels, events or the Daily Challenge, through <strong>Google Firebase Cloud Messaging</strong>. To deliver them, Firebase gives your copy of the Game a random push token and receives it together with the app and device details it needs to deliver the message (such as app version, language and country). The token does not identify you by name, and we do not use it for advertising. Push messages are only shown if you allow notifications. You can turn reminders and push messages off at any time in Android settings (Apps &gt; Arrowind Puzzle &gt; Notifications); the token is deleted when you uninstall the Game.</p>
+  <p>After you reach level 5, the Game may ask whether you want daily reminders. If you allow them, reminders are scheduled on your device (by default at about 10:00 and 21:00). These are local notifications made on your device. From version 1.0.5 the Game may also remind you once on the day you install it, if you stop playing early, and once after about 3 and 7 days away. The hours and texts of reminders come from our server's settings and can differ by country, language and level, but the reminders are still made on your device.</p>
+  <p>We may also send occasional push messages about the Game, such as new levels, events or the Daily Challenge, through <strong>Google Firebase Cloud Messaging</strong>. To deliver them, Firebase gives your copy of the Game a random push token and receives it together with the app and device details it needs to deliver the message (such as app version, language and country). The token does not identify you by name, and we do not use it for advertising. Push messages are only shown if you allow notifications. You can turn reminders and push messages off at any time in Android settings (Apps &gt; Arrowind Puzzle &gt; Notifications); the token is deleted from your device when you uninstall the Game. From version 1.0.5 the Game also sends this token to our own game server; what we do with it and how long we keep it is in section 2.1.</p>
 
   <h3>2.5 Analytics and crash reports</h3>
   <p>To see how the Game is played and to find and fix crashes, the Game uses these services. They receive data directly from your device:</p>
   <ul>
-    <li><strong>Google Firebase Analytics</strong>: gameplay and ad events: level started, completed or failed; hints and boosters used; ad requested, shown, skipped or failed (with the ad network name and error message); and the level each happened on, plus a random app-instance ID, app version, device model, Android version, language, approximate country worked out from your IP address, and session and engagement times. We have switched off its collection of your advertising ID, and Firebase data is not used for ads.</li>
+    <li><strong>Google Firebase Analytics</strong>: gameplay and ad events: level started, completed or failed; hints and boosters used; ad requested, shown, skipped or failed (with the ad network name and error message); and the level each happened on, plus a random app-instance ID, app version, device model, Android version, language, approximate country worked out from your IP address, and session and engagement times. From version 1.0.5 the Game also gives Firebase Analytics your install ID as a user ID, the source and campaign your install came from, your test group number (section 2.1), and one event when you first complete level 10. We have switched off its collection of your advertising ID. Firebase data is not used to choose the ads you see. We may use counts from it, such as how many players from one of our campaigns completed level 10, to measure our own advertising.</li>
     <li><strong>Google Firebase Crashlytics</strong>: when the Game crashes or hits an error, a report with the error and where it happened in the code, device model, Android version, app version, free memory and storage, whether the Game was in the foreground, your install ID and the level you were on.</li>
-    <li><strong>AppMetrica</strong>: the same gameplay events, session times, device and app details, and device identifiers, which can include your advertising ID.</li>
+    <li><strong>AppMetrica</strong>: the same gameplay events, session times, device and app details, and device identifiers, which can include your advertising ID. From version 1.0.5 also your install ID and the estimated value of each ad shown in your copy of the Game.</li>
   </ul>
   <p>Purpose: running, fixing and improving the Game. Legal basis: legitimate interests. Google keeps Analytics data for 14 months and Crashlytics reports for 90 days; AppMetrica keeps data for the periods in its own policy. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://yandex.com/legal/confidential/">AppMetrica legal documents</a>.</p>
 
@@ -204,7 +232,7 @@
   <h3>Your choices</h3>
   <ul>
     <li><strong>Consent message.</strong> If you are in the EEA, the UK, Switzerland or another place where the law requires it, the Game shows Google's consent message before personalised ads are used. You can accept, refuse, or choose by purpose and by partner. If you refuse, you may still see ads, but they will not be personalised using your activity elsewhere. Ads may still use limited data such as your approximate location, device type and the app you are using, to show and measure them and to prevent fraud. From version 1.0.3, the Game also sends your advertising ID to our own server only after you have agreed in this message to information being stored or read on your device (<a href="#collect">section 2.1</a>).</li>
-    <li><strong>Change your choice later</strong> at any time from <em>Settings → Privacy settings</em> in the Game, or by emailing us. Withdrawing consent is as easy as giving it. It does not affect processing that happened before.</li>
+    <li><strong>Change your choice later</strong> at any time from <em>Settings → Privacy Choices</em> in the Game, or by emailing us. The Privacy Choices row is shown where Google's consent message applies to you. Withdrawing consent is as easy as giving it. It does not affect processing that happened before.</li>
     <li><strong>Android settings.</strong> In <em>Settings → Privacy → Ads</em> (the wording varies by phone), you can delete or reset your advertising ID. Once deleted, apps receive a string of zeros instead of an ID, which stops ads being personalised to that ID. Our server then neither keeps nor passes on an advertising ID for you.</li>
     <li><strong>US residents</strong> can opt out of the "sale" or "sharing" of personal data for targeted ads; see <a href="#us">section 10</a>.</li>
   </ul>
@@ -217,7 +245,7 @@
     <li><strong>Google AdMob and advertising partners</strong> (<a href="partners.html">full list</a>), which collect data directly from your device to show, measure and secure ads. We do not upload your display name, profile or league data to them.</li>
     <li><strong>Google Ads, to measure our own campaigns</strong> (from version 1.0.3, and only while we run Google Ads campaigns): when the Game is first opened, our server asks Google which of our campaigns, if any, brought the install. With the question it sends your advertising ID where your choices allow it (<a href="#collect">section 2.1</a>), the ad's click identifier if Google Play gave one, the time of first opening, the app version, your phone's model, Android version and language, your country and IP address, and your consent answers. Google answers with the campaign and ad group, and we then tell Google whether we counted the install for that campaign. Google uses what it receives to count and improve our campaigns, under its own privacy policy.</li>
     <li><strong>Meta (Facebook and Instagram) ads</strong> (from version 1.0.3, and only while we run Meta ads): the Game asks the Facebook, Facebook Lite or Instagram app on your phone, if you have one, which of our ads the install followed. This happens on your device. We do not send your data to Meta to do it.</li>
-    <li><strong>Google (Firebase Analytics and Crashlytics) and AppMetrica</strong>, which receive the analytics and crash data described in <a href="#collect">section 2.5</a> and process it for us.</li>
+    <li><strong>Google (Firebase Analytics, Crashlytics and Cloud Messaging) and AppMetrica</strong>, which receive the analytics and crash data described in <a href="#collect">section 2.5</a> and the push token described in section 2.4, and process them for us.</li>
     <li><strong>Google Play</strong>, which handles downloads, updates and in-app reviews under Google's privacy policy. If you rate the Game 4 or 5 stars in our rating window, Google's review window or the Play Store page opens.</li>
     <li><strong>Authorities or other parties</strong>, if the law requires it, or to protect the rights, property or safety of our players, us or others.</li>
     <li><strong>A buyer or successor</strong>, if the Game or our business is sold, merged or transferred. They must keep to this policy or tell you about any change.</li>
@@ -231,6 +259,8 @@
   <ul>
     <li><strong>League profile, progress and restore code</strong>: until you ask us to delete them, or 24 months after your last activity in the Game, whichever comes first.</li>
     <li><strong>How you came to install the Game, phone details and the coded advertising ID</strong> (from version 1.0.3): the same as your league profile.</li>
+    <li><strong>Play statistics, push notification token, notification setting and test group</strong> (from version 1.0.5): the same as your league profile. A push token is also removed when it stops working.</li>
+    <li><strong>Counts of ad and notification steps, and the details of each level played</strong> (from version 1.0.5): kept only as daily totals that are not linked to you.</li>
     <li><strong>Records of ads shown</strong> (from version 1.0.3): linked to your install ID for the same period. After that, or when you ask for deletion, the install ID is removed from them. The amounts stay only as figures that cannot be linked to you.</li>
     <li><strong>Taps on our tracking links</strong>: for as long as we use them in our advertising reports. On their own they hold no name, install ID or advertising ID.</li>
     <li><strong>IP address</strong>: held in memory for rate limiting for a few minutes; not saved by us.</li>
@@ -264,7 +294,7 @@
     <li>nominate someone to exercise your rights if you die or become unable to (India);</li>
     <li>complain to a data protection authority.</li>
   </ul>
-  <p><strong>How to ask:</strong> email <a href="mailto:kaushik@vayuwebsolution.com">kaushik@vayuwebsolution.com</a>. The Game has no login, so to find your records we need your restore code (from <em>Settings → Save Your Progress</em>) or your display name, country and approximate level. We may ask one follow-up question to confirm the data is yours. We will acknowledge your request within 7 days and answer within 30 days. If a request is complex we may extend this where the law allows, and we will tell you why. Requests are free.</p>
+  <p><strong>How to ask:</strong> email <a href="mailto:kaushik@vayuwebsolution.com">kaushik@vayuwebsolution.com</a>. The Game has no login, so to find your records we need your Player ID (from <em>Settings → Player ID</em>, version 1.0.5 and newer), your restore code (from <em>Settings → Save Your Progress</em>) or your display name, country and approximate level. We may ask one follow-up question to confirm the data is yours. We will acknowledge your request within 7 days and answer within 30 days. If a request is complex we may extend this where the law allows, and we will tell you why. Requests are free.</p>
   <p>We do not make decisions about you based solely on automated processing that have legal or similarly significant effects. Automated checks are used only to keep league scores fair and to decide how often ads are shown.</p>
 
   <h2 id="us">10. US state privacy rights</h2>
@@ -274,7 +304,7 @@
     <li><strong>Sources, purposes and retention</strong>: as described in sections 2 and 7.</li>
     <li><strong>"Sale" and "sharing"</strong>: we do not sell personal data for money. However, letting advertising partners collect identifiers and ad activity from the Game for cross-context behavioural (targeted) advertising may count as a "sale" or "sharing" under these laws. The recipients are the advertising partners on our <a href="partners.html">partners page</a>. From version 1.0.3, while we run Google Ads campaigns, sending the identifiers described in <a href="#share">section 5</a> to Google Ads to measure those campaigns may also count, and Google Ads is then a recipient too. We do not knowingly sell or share the personal data of consumers under 16.</li>
     <li><strong>Your rights</strong>: to know or access, delete, correct, get a portable copy, opt out of the sale or sharing of personal data and of targeted advertising, and not to be treated differently for using these rights.</li>
-    <li><strong>How to opt out of sale, sharing or targeted ads</strong>: open <em>Settings → Privacy settings</em> in the Game and turn off the sale or sharing of your data, or email us with the subject "Do Not Sell or Share". You can also delete your advertising ID in Android settings.</li>
+    <li><strong>How to opt out of sale, sharing or targeted ads</strong>: open <em>Settings → Privacy Choices</em> in the Game, if your copy shows that row, and turn off the sale or sharing of your data, or email us with the subject "Do Not Sell or Share". You can also delete your advertising ID in Android settings.</li>
     <li><strong>Authorised agents</strong> may make a request for you with your signed permission. We may ask you to confirm the request directly.</li>
     <li><strong>Appeals</strong>: if we refuse a request, you can appeal by emailing us with the subject "Privacy Appeal". We will answer within 45 days. If you are still not satisfied, you can contact your state Attorney General.</li>
   </ul>
